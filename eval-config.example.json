@@ -1,0 +1,27 @@
+{
+  "jobName": "support-chatbot-correctness-eval",
+  "roleArn": "arn:aws:iam::YOUR_ACCOUNT_ID:role/BedrockEvaluationRole",
+  "evaluationConfig": {
+    "automated": {
+      "datasetMetricConfigs": [
+        {
+          "taskType": "General",
+          "dataset": {
+            "name": "SupportChatbotEvalDataset",
+            "datasetLocation": {
+              "s3Uri": "s3://your-eval-bucket/output_eval_dataset.jsonl"
+            }
+          },
+          "metricNames": ["Builtin.Correctness"]
+        }
+      ],
+      "evaluatorModelConfig": {
+        "bedrockEvaluatorModels": [
+          {
+            "modelIdentifier": "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+          }
+        ]
+      }
+    }
+  }
+}

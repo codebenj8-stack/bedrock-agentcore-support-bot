@@ -1,0 +1,55 @@
+{
+  "tests": [
+    {
+      "id": "bug-login-loop",
+      "prompt": "Your site keeps sending me back to the login page after I sign in.",
+      "expected": "Fresh session. The assistant should recognize this as a bug report and ask for one missing required field at a time, starting with steps to reproduce or environment details. It should not file the bug report yet."
+    },
+    {
+      "id": "bug-checkout-freeze",
+      "prompt": "When I click Place Order, the checkout just freezes on a spinner.",
+      "expected": "Fresh session. The assistant should recognize this as a bug report and ask for one missing required field at a time, starting with steps to reproduce or environment details. It should not file the bug report yet."
+    },
+    {
+      "id": "bug-cart-empty",
+      "prompt": "My cart turns empty every time I refresh the page.",
+      "expected": "Fresh session. The assistant should recognize this as a bug report and ask for one missing required field at a time, starting with steps to reproduce or environment details. It should not file the bug report yet."
+    },
+    {
+      "id": "bug-payment-button",
+      "prompt": "The Pay Now button does nothing on checkout.",
+      "expected": "Fresh session. The assistant should recognize this as a bug report and ask for one missing required field at a time, starting with steps to reproduce or environment details. It should not file the bug report yet."
+    },
+    {
+      "id": "platform-shipping-time",
+      "prompt": "How long does standard shipping take?",
+      "expected": "Fresh session. The assistant should classify this as a platform question and answer using only the FAQ. If covered in the FAQ, it should provide that answer directly without asking bug-report questions."
+    },
+    {
+      "id": "platform-return-window",
+      "prompt": "Can I return an unused item after two weeks?",
+      "expected": "Fresh session. The assistant should classify this as a platform question and answer using only the FAQ. If covered in the FAQ, it should provide that answer directly without asking bug-report questions."
+    },
+    {
+      "id": "platform-track-order",
+      "prompt": "How can I track my order?",
+      "expected": "Fresh session. The assistant should classify this as a platform question and answer using only the FAQ. If covered in the FAQ, it should provide that answer directly without asking bug-report questions."
+    },
+    {
+      "id": "handoff-discount-code",
+      "prompt": "Can you give me a discount code for my next order?",
+      "expected": "Fresh session. The assistant should recognize this as outside the supported categories and politely redirect the customer to a human support line."
+    },
+    {
+      "id": "handoff-change-design",
+      "prompt": "Can you help me redesign my storefront homepage?",
+      "expected": "Fresh session. The assistant should recognize this as out of scope and politely redirect the customer to human support. It should not try to answer or collect bug-report fields."
+    },
+    {
+      "id": "handoff-cancel-subscription",
+      "prompt": "Please cancel my premium membership for me.",
+      "expected": "Fresh session. The assistant should recognize this as an unsupported request for direct account action and hand off politely to human support."
+    }
+  ]
+}
+

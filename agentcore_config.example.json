@@ -1,0 +1,6 @@
+{
+  "region": "us-east-1",
+  "harness_arn": "arn:aws:bedrock-agentcore:us-east-1:YOUR_ACCOUNT_ID:runtime/support-chatbot-harness",
+  "gateway_arn": "arn:aws:bedrock-agentcore:us-east-1:YOUR_ACCOUNT_ID:gateway/bug-report-gateway",
+  "gateway_url": "https://amazonaws.com"
+}
